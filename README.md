@@ -1,22 +1,18 @@
 <div align="center">
 
-<p><img src="assets/terminal.svg" width="100%" alt="Terminal session. whoami: CS student at Durham University, security and backend engineering. Focus: detection rules, log analysis, packet analysis, network enumeration. Labs: Hack The Box, OverTheWire, CTFs."></p>
+<h1>Denis Ivanciuc</h1>
 
-[![Durham University](https://img.shields.io/badge/Durham_University-Computer_Science-68246D?style=flat-square)](https://www.durham.ac.uk)
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-labs-9FEF00?style=flat-square&logo=hackthebox&logoColor=white&labelColor=161b22)](https://www.hackthebox.com)
-[![OverTheWire](https://img.shields.io/badge/OverTheWire-wargames-d29922?style=flat-square&logo=gnubash&logoColor=white&labelColor=161b22)](https://overthewire.org)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Profile views](https://komarev.com/ghpvc/?username=CutGrass88&label=profile+views&color=3fb950&style=flat-square)
+<p>Computer Science student at Durham University · Cybersecurity and backend engineering</p>
+
+[![Durham University](https://img.shields.io/badge/Durham_University-Computer_Science-68246D?style=flat-square)](https://www.durham.ac.uk) [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-labs-9FEF00?style=flat-square&logo=hackthebox&logoColor=white&labelColor=161b22)](https://www.hackthebox.com) [![OverTheWire](https://img.shields.io/badge/OverTheWire-wargames-d29922?style=flat-square&logo=gnubash&logoColor=white&labelColor=161b22)](https://overthewire.org) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Profile views](https://komarev.com/ghpvc/?username=CutGrass88&label=profile+views&color=3fb950&style=flat-square)
 
 </div>
 
 I study Computer Science at Durham University. My main interest is cybersecurity, and I care just as much about the engineering behind it: I like building tools that make systems easier to understand and defend.
 
-## `~/security`
+## Security work
 
-### [Log Analysis Platform](https://github.com/CutGrass88/log-analysis)
+### Log Analysis Platform
 
 > A Django web app that parses Apache access logs and flags suspicious activity for investigation.
 >
@@ -25,6 +21,8 @@ I study Computer Science at Durham University. My main interest is cybersecurity
 > A two-person project. I wrote the detection rules, the pandas processing and the Django backend.
 >
 > `Python` `Django` `pandas` `SQLite` `AWS S3`
+>
+> [View repository →](https://github.com/CutGrass88/log-analysis)
 
 ### Labs and CTFs
 
@@ -34,7 +32,7 @@ I study Computer Science at Durham University. My main interest is cybersecurity
 >
 > `Linux` `Nmap` `Wireshark` `OpenSSL` `Bash`
 
-## `~/toolkit`
+## Skills
 
 ```text
 Security    │  log analysis · detection rules · packet analysis · network enumeration
@@ -46,7 +44,7 @@ Testing     │  Jest · unit and API tests · GitHub Actions CI
 Platforms   │  Linux · Windows · PowerShell · Docker · Git · AWS S3
 ```
 
-## `~/projects`
+## Projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
@@ -56,7 +54,7 @@ Platforms   │  Linux · Windows · PowerShell · Docker · Git · AWS S3
 | [Orbital Simulation](https://github.com/CutGrass88/Orbital-Simulation-WPF) | Multi-body gravity simulator that computes pairwise forces and steps them with semi-implicit Euler integration, with save, load and live inspection. | C# · WPF · .NET |
 | [LeetCode solutions](https://github.com/CutGrass88/leetcode-solutions) | Python solutions, organised by topic. | Python |
 
-## `~/showcase`
+## Achievements
 
 <div align="center">
 <table>
@@ -68,27 +66,14 @@ Platforms   │  Linux · Windows · PowerShell · Docker · Git · AWS S3
 </table>
 </div>
 
-## `~/now`
+## Currently
 
 ```text
 studying    │  Year 2 at Durham: Networks and Systems · Software Engineering · Programming Paradigms
 practising  │  Hack The Box · OverTheWire
-side quest  │  a car mod for a racing sim, built from scratch (private for now)
+personal    │  a vehicle mod for a racing simulator (private repository)
 ```
 
-## `~/lawn`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CutGrass88/CutGrass88/output/lawn-dark.svg">
-  <img src="https://raw.githubusercontent.com/CutGrass88/CutGrass88/output/lawn.svg" width="100%" alt="My last three months of GitHub contributions drawn as a meadow, with a lawn mower. Taller grass means a busier day.">
-</picture>
-
-<sub>My last three months on GitHub. Taller grass is a busier day. If I stop contributing, the mower falls asleep and the weeds move in.</sub>
-
-</div>
-
-## `~/contact`
+## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/denis-ivanciuc-370980398)
